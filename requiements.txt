@@ -1,0 +1,11 @@
+openai
+python-dotenv
+faster-whisper
+sounddevice
+numpy
+pyttsx3
+webrtcvad-wheels
+librosa
+scipy
+torch
+# Resemblyzer is installed separately, see README step:  pip install resemblyzer --no-deps
